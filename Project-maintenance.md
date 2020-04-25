@@ -1,7 +1,7 @@
 ## Labels
-1. Any issue must to have exactly 3 labels
+1. Any issue must have exactly 3 labels
 2. Issue may only have a single label of each type.
-   1. **EX:** Issue can not have both `Open` and `In progress` status labels at the same time
+   1. EX: Issue can not have both `Open` and `In progress` status labels at the same time
 2. The labels are split into 3 different categories
    1. Status label
       1. Label, indicating the lifecycle of the issue
